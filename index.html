@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velour Cellar — Fine Wines</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600\\\&family=Inter:wght@300;400;500;600\\\&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">Velour Cellar</a>
+    <ul class="nav-links">
+      <li><a href="#collection">Collection</a></li>
+      <li><a href="#featured">Featured</a></li>
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-cart" aria-label="Cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count">0</span>
+      </button>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Est. 1987 · Bordeaux &amp; Beyond</p>
+      <h1 class="hero-title">Wine is the<br/><em>poetry of earth</em></h1>
+      <p class="hero-sub">Curated cellars from Burgundy to Napa, hand-selected by sommeliers who drink what they sell.</p>
+      <div class="hero-cta">
+        <a href="#collection" class="btn btn-primary">Explore Collection</a>
+        <a href="#featured" class="btn btn-ghost">This Season's Picks</a>
+      </div>
+    </div>
+
+    <!-- HERO VISUAL: floating bottle + glass -->
+    <div class="hero-visual-wrap">
+      <div class="hero-glow-orb hero-glow-burgundy"></div>
+      <div class="hero-glow-orb hero-glow-gold"></div>
+      <div class="hero-scene">
+        <div class="hero-bottle-container">
+          <div class="bottle-shadow"></div>
+        </div>
+        <div class="hero-glass-container">
+          <img
+            class="hero-glass-img"
+            src="https://thumbs.dreamstime.com/b/vector-hand-drawn-illustration-wine-apetizers-square-border-composition-grape-cheeze-rosemary-spices-botte-wineglass-77649525.jpg?w=768 "
+            alt="Wine glass"
+          />
+        </div>
+      </div>
+      <div class="hero-reflection"></div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="stat"><span class="stat-num">2,400+</span><span class="stat-label">Bottles in Cellar</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num">38</span><span class="stat-label">Wine Regions</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num">15</span><span class="stat-label">Master Sommeliers</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num">97°</span><span class="stat-label">Avg. Critic Score</span></div>
+  </div>
+
+  <!-- COLLECTION -->
+  <section class="collection" id="collection">
+    <div class="section-header">
+      <p class="section-eyebrow">The Collection</p>
+      <h2 class="section-title">Wines Worth Waiting For</h2>
+      <p class="section-desc">Every bottle tells a story of soil, climate, and care. We tell it honestly.</p>
+    </div>
+
+    <div class="filter-tabs">
+      <button class="tab active" data-filter="all">All Wines</button>
+      <button class="tab" data-filter="red">Red</button>
+      <button class="tab" data-filter="white">White</button>
+      <button class="tab" data-filter="rose">Rosé</button>
+      <button class="tab" data-filter="sparkling">Sparkling</button>
+    </div>
+
+    <div class="wine-grid" id="wineGrid"></div>
+  </section>
+
+  <!-- FEATURED -->
+  <section class="featured" id="featured">
+    <div class="featured-ambient-left"></div>
+    <div class="featured-ambient-right"></div>
+    <div class="featured-inner">
+      <div class="featured-text">
+        <p class="section-eyebrow" style="color:#C9962A">Season's Pick</p>
+        <h2 class="section-title" style="color:#F5EDD6">The 2019 Pétrus<br/>Pomerol</h2>
+        <p class="featured-desc">A once-in-a-decade vintage from the legendary Merlot-dominant estate. Deep garnet with notes of black truffle, cedar, and dark cherry. An investment as much as an indulgence.</p>
+        <ul class="featured-details">
+          <li><span class="detail-label">Region</span><span>Pomerol, Bordeaux</span></li>
+          <li><span class="detail-label">Grape</span><span>Merlot 95%, Cab Franc 5%</span></li>
+          <li><span class="detail-label">Vintage</span><span>2019</span></li>
+          <li><span class="detail-label">Score</span><span>100 pts — Wine Spectator</span></li>
+        </ul>
+        <div class="featured-price-row">
+          <span class="featured-price">₹48,500</span>
+          <button class="btn btn-primary" onclick="addToCart('Pétrus Pomerol 2019', 48500)">Add to Cellar</button>
+        </div>
+      </div>
+
+      <!-- LUXURY SHOWCASE VISUAL -->
+      <div class="featured-visual">
+        <div class="featured-light-beam"></div>
+        <div class="featured-ring featured-ring-outer"></div>
+        <div class="featured-ring featured-ring-inner"></div>
+        <div class="featured-bottle-stage">
+          <img
+            class="featured-img"
+            src="https://images.unsplash.com/photo-1474722883778-792e7990302f?w=400&q=80&fit=crop&crop=center"
+            alt="Pétrus Pomerol 2019"
+          />
+          <div class="featured-bottle-glow"></div>
+          <div class="featured-reflection">
+            <img
+              class="featured-img-reflection"
+              src="https://images.unsplash.com/photo-1474722883778-792e7990302f?w=400&q=80&fit=crop&crop=center"
+              alt=""
+              aria-hidden="true"
+            />
+          </div>
+        </div>
+        <div class="featured-score-badge">
+          <span class="badge-score-num">100</span>
+          <span class="badge-score-pts">pts</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story" id="story">
+    <div class="story-inner">
+      <div class="story-img-col">
+        <img src="https://wpcdn.us-midwest-1.vip.tn-cloud.net/www.rimonthly.com/content/uploads/2022/08/i/t/wine-cheers-scaled.jpg" alt="Wine cellar" class="story-img" onerror="this.style.background='#3D0B1A';this.style.minHeight='400px'" />
+      </div>
+      <div class="story-text-col">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">Three Generations of<br/>Obsession</h2>
+        <p>What began as a small import licence in 1987 has become one of India's most trusted fine wine houses. We travel to the estates, sleep in the vineyards, and carry bottles back ourselves when we have to.</p>
+        <p>We do not list wines we haven't tasted. We do not sell scores — we sell stories, and the bottles that carry them.</p>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="newsletter-inner">
+      <h2>A Note from the Cellar</h2>
+      <p>Monthly: one arrival, one tasting note, one reason to open something special.</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="your@email.com" class="newsletter-input" id="emailInput" />
+        <button class="btn btn-primary" onclick="subscribeNewsletter()">Subscribe</button>
+      </div>
+      <p class="newsletter-note" id="subscribeMsg"></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">Velour Cellar</p>
+        <p class="footer-tagline">Fine wines, honestly curated.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Twitter">TW</a>
+          <a href="#" aria-label="LinkedIn">LI</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">Red Wines</a></li>
+          <li><a href="#">White Wines</a></li>
+          <li><a href="#">Rosé &amp; Sparkling</a></li>
+          <li><a href="#">Gift Sets</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Sommelier Team</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>hello@velourcellar.com</p>
+        <p>+91 22 4001 8800</p>
+        <p>Mumbai · Delhi · Bangalore</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Velour Cellar. All rights reserved.</p>
+      <p>Please drink responsibly. Must be 25+ to purchase.</p>
+    </div>
+  </footer>
+
+  <!-- CART TOAST -->
+  <div class="cart-toast" id="cartToast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
